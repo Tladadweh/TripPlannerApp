@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">TripPlannerApp</string>
+    <string name="trip_name">Trip name</string>
+    <string name="task_title">Task title</string>
+    <string name="transport">Transport</string>
+    <string name="stay">Stay</string>
+    <string name="activity">Activity</string>
+    <string name="packing">Packing</string>
+    <string name="task_completed">Task completed</string>
+    <string name="high_priority">High priority</string>
+    <string name="no_date_selected">No date selected</string>
+    <string name="pick_date">Pick date</string>
+    <string name="note_optional">Note (optional)</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="add_new_task">Add new task</string>
+    <string name="view_summary">View summary</string>
+    <string name="total_tasks_0">total_tasks_0</string>
+    <string name="completed_0">completed_0</string>
+    <string name="not_completed_0">not_completed_0</string>
+    <string name="high_priority_0">high_priority_0</string>
+    <string name="normal_priority_0">normal_priority_0</string>
+    <string name="different_trips_0">different_trips_0</string>
+    <string name="no_trips_yet">no_trips_yet</string>
+    <string name="high">High</string>
+    <string name="tripName">Trip name</string>
+    <string name="taskTitle">Task title</string>
+    <string name="task_type">Task type</string>
+    <string name="trip_planner">Trip planner</string>
+    <string name="search_tasks">Search tasks</string>
+    <string name="back_to_main">Back to main</string>
+    <string name="trips">Trips</string>
+    <string name="priority">Priority</string>
+    <string name="overall_tasks">OverAll Tasks</string>
+    <string name="trip_summary">Trip Summary</string>
+    <string name="task">Task</string>
+</resources>

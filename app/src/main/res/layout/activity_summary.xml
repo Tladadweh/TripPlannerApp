@@ -1,0 +1,152 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp"
+    android:paddingTop="32dp"
+    android:background="#F3E5F5"
+    android:fitsSystemWindows="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <TextView
+            android:id="@+id/tvSummaryTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/trip_summary"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#212121"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="12dp" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="#E3F2FD"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/overall_tasks"
+                android:textStyle="bold"
+                android:textColor="#0D47A1"
+                android:paddingBottom="8dp"
+                android:drawableStart="@android:drawable/ic_menu_sort_by_size"
+                android:drawablePadding="4dp" />
+
+            <TextView
+                android:id="@+id/tvTotalTasksValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/total_tasks_0"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvCompletedValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/completed_0"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvPendingValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/not_completed_0"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="#FFF8E1"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="12dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/priority"
+                android:textStyle="bold"
+                android:textColor="#F57F17"
+                android:paddingBottom="8dp"
+                android:drawableStart="@android:drawable/ic_menu_manage"
+                android:drawablePadding="4dp" />
+
+            <TextView
+                android:id="@+id/tvHighPriorityValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/high_priority_0"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvNormalPriorityValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/normal_priority_0"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="12dp"
+            android:background="#E8F5E9"
+            android:layout_marginHorizontal="4dp"
+            android:layout_marginBottom="16dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/trips"
+                android:textStyle="bold"
+                android:textColor="#1B5E20"
+                android:paddingBottom="8dp"
+                android:drawableStart="@android:drawable/ic_menu_mapmode"
+                android:drawablePadding="4dp" />
+
+            <TextView
+                android:id="@+id/tvTripsCountValue"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/different_trips_0"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvTripsBreakdown"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:paddingTop="4dp"
+                android:text="@string/no_trips_yet"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnBackHome"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/back_to_main"
+            android:textAllCaps="false"
+            android:padding="10dp"
+            android:layout_marginHorizontal="32dp"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="16dp"
+            android:backgroundTint="#9E9E9E"
+            android:textColor="@android:color/white"
+            android:drawableStart="@android:drawable/ic_media_previous"
+            android:drawablePadding="6dp" />
+
+    </LinearLayout>
+</ScrollView>
